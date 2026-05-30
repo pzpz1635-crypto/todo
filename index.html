@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ежедневник</title>
+    <link rel="stylesheet" href="todo.css">
+</head>
+<body>
+    <h1>Мой ежедневник</h1>
+
+    <div class="date-picker">
+        <label for="dateInput">Дата:</label>
+        <input type="date" id="dateInput">
+    </div>
+
+    <div class="stats">
+        <span id="doneCount">Выполнено: 0</span>
+        <span id="totalCount">Всего: 0</span>
+    </div>
+
+    <div class="add-task">
+        <input type="text" id="taskInput" placeholder="Что нужно сделать?">
+        <select id="categorySelect">
+            <option value="work">Работа</option>
+            <option value="study">Учёба</option>
+            <option value="personal">Личное</option>
+        </select>
+        <label>
+            <input type="checkbox" id="priorityCheck"> Важное
+        </label>
+        <button onclick="addTask()">Добавить</button>
+    </div>
+
+    <ul id="taskList"></ul>
+
+    <div class="actions">
+        <button onclick="clearCompleted()">Удалить выполненные</button>
+    </div>
+
+    <script src="todo.js"></script>
+</body>
+</html>
